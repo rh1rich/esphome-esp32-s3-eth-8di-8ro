@@ -364,13 +364,13 @@ text_sensor:
     dns_address:
       name: WiFi DNS Address
       entity_category: diagnostic
-  - platform: ethernet_info
-    ip_address:
-      name: Ethernet IP Address
-      entity_category: diagnostic
-    mac_address:
-      name: Ethernet MAC Address
-      entity_category: diagnostic
-    dns_address:
-      name: Ethernet DNS Address
-      entity_category: diagnostic
+  # - platform: ethernet_info
+  #   ip_address:
+  #     name: Ethernet IP Address
+  #     entity_category: diagnostic
+  #   mac_address:
+  #     name: Ethernet MAC Address
+  #     entity_category: diagnostic
+  #   dns_address:
+  #     name: Ethernet DNS Address
+  #     entity_category: diagnostic
