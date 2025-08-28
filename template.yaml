@@ -9,7 +9,7 @@ esphome:
     - priority: 600
       then:
         # read time from RTC on boot
-        - pcf85063.read_time: time_onboard
+        - pcf85063.read_time
 
 # ESP32-S3-WROOM-1U-N16R8
 # Flash: 16MB (QuadSPI)
@@ -132,7 +132,7 @@ time:
     on_time_sync:
       then:
         # update RTC after successful synchronization
-        - pcf85063.write_time: time_onboard
+        - pcf85063.write_time
 
 # Using RGB led to signal network status:
 #   Orange = wifi connected
